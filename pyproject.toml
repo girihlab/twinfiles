@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twinfiles"
+version = "0.1.0"
+description = "Find duplicate files by content. Reports only, never deletes. One Python file."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+twinfiles = "twinfiles:main"
+
+[tool.setuptools]
+py-modules = ["twinfiles"]
